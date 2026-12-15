@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="118" viewBox="0 0 900 118">
+<rect width="900" height="118" fill="#1e1e1e"/>
+<rect width="900" height="30" fill="#252526"/>
+<text x="12" y="21" fill="#cccccc" font-family="Segoe UI, sans-serif" font-size="15" xml:space="preserve">Lab06 &gt; hello.py</text>
+<text x="14" y="54" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  1</text>
+<text x="64" y="54" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">name = input("Nhap ten cua ban: ")</text>
+<text x="14" y="76" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  2</text>
+<text x="64" y="76" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">print("Xin chao, " + name)</text>
+<text x="14" y="98" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  3</text>
+<text x="64" y="98" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">print("Lab 6 bat dau!")</text>
+</svg>

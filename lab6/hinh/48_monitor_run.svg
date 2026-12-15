@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="496" viewBox="0 0 900 496">
+<rect width="900" height="496" fill="#1e1e1e"/>
+<rect width="900" height="30" fill="#252526"/>
+<text x="12" y="21" fill="#cccccc" font-family="Segoe UI, sans-serif" font-size="15" xml:space="preserve">TERMINAL - PowerShell</text>
+<text x="14" y="54" fill="#cccccc" font-family="Consolas, monospace" font-size="17" xml:space="preserve">PS D:\labHuynh\LAB16\Lab06_SV\Lab06_SV\Lab06&gt; </text>
+<text x="428.0" y="54" fill="#dcdcaa" font-family="Consolas, monospace" font-size="17" font-weight="bold" xml:space="preserve">.\.venv\Scripts\python.exe .\monitor\monitor.py</text>
+<rect x="8" y="59" width="884" height="20" fill="none" stroke="#ff4040" stroke-width="2"/>
+<text x="14" y="76" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">Sample 1 | CPU 21.8% | Memory 69.8% | Disk 21.4% | Network sent=341390774 recv=1516039133</text>
+<text x="14" y="98" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  PID=2268 Name=MemCompression Mem=10.8%</text>
+<text x="14" y="120" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  PID=6168 Name=claude.exe Mem=4.0%</text>
+<text x="14" y="142" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  PID=18588 Name=MsMpEng.exe Mem=2.6%</text>
+<text x="14" y="164" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  PID=1992 Name=claude.exe Mem=1.9%</text>
+<text x="14" y="186" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  PID=13212 Name=explorer.exe Mem=1.9%</text>
+<rect x="8" y="191" width="884" height="20" fill="none" stroke="#ff4040" stroke-width="2"/>
+<text x="14" y="208" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">Sample 2 | CPU 6.9% | Memory 69.8% | Disk 21.4% | Network sent=341518775 recv=1516077662</text>
+<text x="14" y="230" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  PID=2268 Name=MemCompression Mem=10.8%</text>
+<text x="14" y="252" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  PID=6168 Name=claude.exe Mem=4.0%</text>
+<text x="14" y="274" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  PID=18588 Name=MsMpEng.exe Mem=2.7%</text>
+<text x="14" y="296" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  PID=1992 Name=claude.exe Mem=1.9%</text>
+<text x="14" y="318" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  PID=13212 Name=explorer.exe Mem=1.9%</text>
+<rect x="8" y="323" width="884" height="20" fill="none" stroke="#ff4040" stroke-width="2"/>
+<text x="14" y="340" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">Sample 3 | CPU 18.8% | Memory 69.8% | Disk 21.4% | Network sent=341672869 recv=1516317866</text>
+<text x="14" y="362" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  PID=2268 Name=MemCompression Mem=10.8%</text>
+<text x="14" y="384" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  PID=6168 Name=claude.exe Mem=4.0%</text>
+<text x="14" y="406" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  PID=18588 Name=MsMpEng.exe Mem=2.6%</text>
+<text x="14" y="428" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  PID=13212 Name=explorer.exe Mem=1.9%</text>
+<text x="14" y="450" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  PID=1992 Name=claude.exe Mem=1.9%</text>
+<rect x="8" y="455" width="884" height="20" fill="none" stroke="#ff4040" stroke-width="2"/>
+<text x="14" y="472" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">Saved: system_monitor.log</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="298" viewBox="0 0 900 298">
+<rect width="900" height="298" fill="#1e1e1e"/>
+<rect width="900" height="30" fill="#252526"/>
+<text x="12" y="21" fill="#cccccc" font-family="Segoe UI, sans-serif" font-size="15" xml:space="preserve">TERMINAL B - PowerShell</text>
+<text x="14" y="54" fill="#cccccc" font-family="Consolas, monospace" font-size="17" xml:space="preserve">PS D:\labHuynh\LAB16\Lab06_SV\Lab06_SV\Lab06&gt; </text>
+<text x="428.0" y="54" fill="#dcdcaa" font-family="Consolas, monospace" font-size="17" font-weight="bold" xml:space="preserve">ping -n 3 127.0.0.1   # Terminal B</text>
+<text x="14" y="76" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve"></text>
+<text x="14" y="98" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">Pinging 127.0.0.1 with 32 bytes of data:</text>
+<text x="14" y="120" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">Reply from 127.0.0.1: bytes=32 time&lt;1ms TTL=128</text>
+<text x="14" y="142" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">Reply from 127.0.0.1: bytes=32 time&lt;1ms TTL=128</text>
+<text x="14" y="164" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">Reply from 127.0.0.1: bytes=32 time&lt;1ms TTL=128</text>
+<text x="14" y="186" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve"></text>
+<text x="14" y="208" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">Ping statistics for 127.0.0.1:</text>
+<text x="14" y="230" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">    Packets: Sent = 3, Received = 3, Lost = 0 (0% loss),</text>
+<text x="14" y="252" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">Approximate round trip times in milli-seconds:</text>
+<text x="14" y="274" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">    Minimum = 0ms, Maximum = 0ms, Average = 0ms</text>
+</svg>

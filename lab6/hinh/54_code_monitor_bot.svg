@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="822" viewBox="0 0 900 822">
+<rect width="900" height="822" fill="#1e1e1e"/>
+<rect width="900" height="30" fill="#252526"/>
+<text x="12" y="21" fill="#cccccc" font-family="Segoe UI, sans-serif" font-size="15" xml:space="preserve">Lab06 &gt; monitor &gt; monitor-bot.py</text>
+<text x="14" y="54" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  1</text>
+<text x="64" y="54" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">import asyncio</text>
+<text x="14" y="76" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  2</text>
+<text x="64" y="76" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">from getpass import getpass</text>
+<text x="14" y="98" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  3</text>
+<text x="64" y="98" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve"></text>
+<text x="14" y="120" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  4</text>
+<text x="64" y="120" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">import psutil</text>
+<text x="14" y="142" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  5</text>
+<text x="64" y="142" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">from telegram import Bot</text>
+<text x="14" y="164" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  6</text>
+<text x="64" y="164" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">from telegram.error import TelegramError</text>
+<text x="14" y="186" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  7</text>
+<text x="64" y="186" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve"></text>
+<text x="14" y="208" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  8</text>
+<text x="64" y="208" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">SAMPLES = 3</text>
+<text x="14" y="230" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  9</text>
+<text x="64" y="230" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">WAIT = 60</text>
+<text x="14" y="252" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 10</text>
+<text x="64" y="252" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve"></text>
+<text x="14" y="274" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 11</text>
+<text x="64" y="274" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve"></text>
+<text x="14" y="296" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 12</text>
+<text x="64" y="296" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">async def main():</text>
+<text x="14" y="318" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 13</text>
+<text x="64" y="318" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">    token = getpass("Bot token (hidden): ").strip()</text>
+<text x="14" y="340" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 14</text>
+<text x="64" y="340" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">    chat_text = input("Chat ID: ").strip()</text>
+<text x="14" y="362" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 15</text>
+<text x="64" y="362" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">    try:</text>
+<text x="14" y="384" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 16</text>
+<text x="64" y="384" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        chat_id = int(chat_text)</text>
+<text x="14" y="406" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 17</text>
+<text x="64" y="406" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">    except ValueError:</text>
+<text x="14" y="428" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 18</text>
+<text x="64" y="428" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        print("Chat ID phai la so.")</text>
+<text x="14" y="450" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 19</text>
+<text x="64" y="450" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        return</text>
+<text x="14" y="472" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 20</text>
+<text x="64" y="472" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve"></text>
+<text x="14" y="494" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 21</text>
+<text x="64" y="494" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">    async with Bot(token) as bot:</text>
+<text x="14" y="516" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 22</text>
+<text x="64" y="516" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        for n in range(1, SAMPLES + 1):</text>
+<text x="14" y="538" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 23</text>
+<text x="64" y="538" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">            cpu = psutil.cpu_percent(interval=1)</text>
+<text x="14" y="560" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 24</text>
+<text x="64" y="560" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">            ram = psutil.virtual_memory().percent</text>
+<text x="14" y="582" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 25</text>
+<text x="64" y="582" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">            text = f"Lab 6 | Sample {n}\nCPU: {cpu}%\nRAM: {ram}%"</text>
+<text x="14" y="604" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 26</text>
+<text x="64" y="604" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">            await bot.send_message(chat_id=chat_id, text=text)</text>
+<text x="14" y="626" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 27</text>
+<text x="64" y="626" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">            print(f"Sent: Sample {n} | CPU {cpu}% | RAM {ram}%", flush=True)</text>
+<text x="14" y="648" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 28</text>
+<text x="64" y="648" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">            if n &lt; SAMPLES:</text>
+<text x="14" y="670" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 29</text>
+<text x="64" y="670" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">                await asyncio.sleep(WAIT)</text>
+<text x="14" y="692" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 30</text>
+<text x="64" y="692" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve"></text>
+<text x="14" y="714" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 31</text>
+<text x="64" y="714" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve"></text>
+<text x="14" y="736" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 32</text>
+<text x="64" y="736" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">try:</text>
+<text x="14" y="758" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 33</text>
+<text x="64" y="758" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">    asyncio.run(main())</text>
+<text x="14" y="780" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 34</text>
+<text x="64" y="780" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">except TelegramError as error:</text>
+<text x="14" y="802" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 35</text>
+<text x="64" y="802" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">    print("[LOI]", type(error).__name__)</text>
+</svg>
