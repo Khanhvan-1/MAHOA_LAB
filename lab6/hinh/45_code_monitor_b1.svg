@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="140" viewBox="0 0 900 140">
+<rect width="900" height="140" fill="#1e1e1e"/>
+<rect width="900" height="30" fill="#252526"/>
+<text x="12" y="21" fill="#cccccc" font-family="Segoe UI, sans-serif" font-size="15" xml:space="preserve">Lab06 &gt; monitor &gt; monitor_b1.py</text>
+<text x="14" y="54" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  1</text>
+<text x="64" y="54" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">import psutil</text>
+<text x="14" y="76" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  2</text>
+<text x="64" y="76" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve"></text>
+<text x="14" y="98" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  3</text>
+<text x="64" y="98" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">print("CPU:", psutil.cpu_percent(interval=1), "%")</text>
+<text x="14" y="120" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  4</text>
+<text x="64" y="120" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">print("RAM:", psutil.virtual_memory().percent, "%")</text>
+</svg>

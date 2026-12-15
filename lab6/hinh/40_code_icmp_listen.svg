@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="932" viewBox="0 0 900 932">
+<rect width="900" height="932" fill="#1e1e1e"/>
+<rect width="900" height="30" fill="#252526"/>
+<text x="12" y="21" fill="#cccccc" font-family="Segoe UI, sans-serif" font-size="15" xml:space="preserve">Lab06 &gt; icmp &gt; icmp_listen.py</text>
+<text x="14" y="54" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  1</text>
+<text x="64" y="54" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">from pathlib import Path</text>
+<text x="14" y="76" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  2</text>
+<text x="64" y="76" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve"></text>
+<text x="14" y="98" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  3</text>
+<text x="64" y="98" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">from scapy.all import ICMP, IP, conf, sniff, wrpcap</text>
+<text x="14" y="120" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  4</text>
+<text x="64" y="120" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve"></text>
+<text x="14" y="142" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  5</text>
+<text x="64" y="142" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">OUTPUT = Path(__file__).resolve().parent / "icmp_original.pcap"</text>
+<text x="14" y="164" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  6</text>
+<text x="64" y="164" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve"></text>
+<text x="14" y="186" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  7</text>
+<text x="64" y="186" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve"></text>
+<text x="14" y="208" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  8</text>
+<text x="64" y="208" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">def find_loopback():</text>
+<text x="14" y="230" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  9</text>
+<text x="64" y="230" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">    for card in conf.ifaces.values():</text>
+<text x="14" y="252" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 10</text>
+<text x="64" y="252" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        if "npf_loopback" in card.network_name.lower():</text>
+<text x="14" y="274" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 11</text>
+<text x="64" y="274" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">            return card</text>
+<text x="14" y="296" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 12</text>
+<text x="64" y="296" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        if card.name == "lo":</text>
+<text x="14" y="318" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 13</text>
+<text x="64" y="318" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">            return card</text>
+<text x="14" y="340" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 14</text>
+<text x="64" y="340" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">    return None</text>
+<text x="14" y="362" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 15</text>
+<text x="64" y="362" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve"></text>
+<text x="14" y="384" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 16</text>
+<text x="64" y="384" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve"></text>
+<text x="14" y="406" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 17</text>
+<text x="64" y="406" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">def show_icmp(pkt):</text>
+<text x="14" y="428" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 18</text>
+<text x="64" y="428" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">    if IP in pkt and ICMP in pkt:</text>
+<text x="14" y="450" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 19</text>
+<text x="64" y="450" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        icmp = pkt[ICMP]</text>
+<text x="14" y="472" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 20</text>
+<text x="64" y="472" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        print(f"{pkt[IP].src} -&gt; {pkt[IP].dst} Type={icmp.type} "</text>
+<text x="14" y="494" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 21</text>
+<text x="64" y="494" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">              f"ID={icmp.id} Seq={icmp.seq} Payload={len(icmp.payload)} bytes")</text>
+<text x="14" y="516" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 22</text>
+<text x="64" y="516" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve"></text>
+<text x="14" y="538" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 23</text>
+<text x="64" y="538" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve"></text>
+<text x="14" y="560" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 24</text>
+<text x="64" y="560" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">loopback = find_loopback()</text>
+<text x="14" y="582" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 25</text>
+<text x="64" y="582" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">if loopback is None:</text>
+<text x="14" y="604" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 26</text>
+<text x="64" y="604" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">    print("[LOI] Khong thay Loopback. Kiem tra Npcap.")</text>
+<text x="14" y="626" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 27</text>
+<text x="64" y="626" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">    raise SystemExit(1)</text>
+<text x="14" y="648" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 28</text>
+<text x="64" y="648" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve"></text>
+<text x="14" y="670" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 29</text>
+<text x="64" y="670" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">OUTPUT.unlink(missing_ok=True)</text>
+<text x="14" y="692" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 30</text>
+<text x="64" y="692" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">print("Waiting for local ping (30 seconds)...", flush=True)</text>
+<text x="14" y="714" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 31</text>
+<text x="64" y="714" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">packets = sniff(iface=loopback, filter="icmp", prn=show_icmp,</text>
+<text x="14" y="736" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 32</text>
+<text x="64" y="736" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">                count=6, timeout=30)</text>
+<text x="14" y="758" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 33</text>
+<text x="64" y="758" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve"></text>
+<text x="14" y="780" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 34</text>
+<text x="64" y="780" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">requests = [p for p in packets if ICMP in p and p[ICMP].type == 8]</text>
+<text x="14" y="802" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 35</text>
+<text x="64" y="802" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">if not requests:</text>
+<text x="14" y="824" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 36</text>
+<text x="64" y="824" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">    print("No echo request captured.")</text>
+<text x="14" y="846" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 37</text>
+<text x="64" y="846" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">    raise SystemExit(1)</text>
+<text x="14" y="868" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 38</text>
+<text x="64" y="868" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve"></text>
+<text x="14" y="890" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 39</text>
+<text x="64" y="890" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">wrpcap(str(OUTPUT), requests[0])</text>
+<text x="14" y="912" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 40</text>
+<text x="64" y="912" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">print("Saved:", OUTPUT.name)</text>
+</svg>

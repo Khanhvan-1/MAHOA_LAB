@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2322" height="1482" viewBox="0 0 2322 1482">
+<rect width="2322" height="1482" fill="#1e1e1e"/>
+<rect width="2322" height="30" fill="#252526"/>
+<text x="12" y="21" fill="#cccccc" font-family="Segoe UI, sans-serif" font-size="15" xml:space="preserve">Lab06 &gt; webserver &gt; index.html</text>
+<text x="14" y="54" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  1</text>
+<text x="64" y="54" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">&lt;!DOCTYPE html&gt;</text>
+<text x="14" y="76" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  2</text>
+<text x="64" y="76" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">&lt;html lang="vi"&gt;</text>
+<text x="14" y="98" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  3</text>
+<text x="64" y="98" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">&lt;head&gt;</text>
+<text x="14" y="120" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  4</text>
+<text x="64" y="120" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">    &lt;meta charset="utf-8"&gt;</text>
+<text x="14" y="142" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  5</text>
+<text x="64" y="142" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">    &lt;title&gt;Lab 6 - Trang chủ&lt;/title&gt;</text>
+<text x="14" y="164" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  6</text>
+<text x="64" y="164" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">    &lt;style&gt;</text>
+<text x="14" y="186" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  7</text>
+<text x="64" y="186" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        * { box-sizing: border-box; margin: 0; padding: 0; }</text>
+<text x="14" y="208" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  8</text>
+<text x="64" y="208" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        body {</text>
+<text x="14" y="230" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  9</text>
+<text x="64" y="230" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">            min-height: 100vh; display: flex; align-items: center; justify-content: center;</text>
+<text x="14" y="252" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 10</text>
+<text x="64" y="252" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">            font-family: "Segoe UI", Arial, sans-serif; color: #fff; overflow: hidden;</text>
+<text x="14" y="274" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 11</text>
+<text x="64" y="274" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">            background: linear-gradient(-45deg, #ff006e, #8338ec, #3a86ff, #06d6a0);</text>
+<text x="14" y="296" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 12</text>
+<text x="64" y="296" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">            background-size: 400% 400%; animation: nen 12s ease infinite;</text>
+<text x="14" y="318" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 13</text>
+<text x="64" y="318" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        }</text>
+<text x="14" y="340" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 14</text>
+<text x="64" y="340" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        @keyframes nen { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }</text>
+<text x="14" y="362" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 15</text>
+<text x="64" y="362" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        .bong { position: fixed; border-radius: 50%; background: rgba(255,255,255,.18); animation: bay 9s ease-in-out infinite; }</text>
+<text x="14" y="384" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 16</text>
+<text x="64" y="384" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        .b1 { width: 180px; height: 180px; top: 8%; left: 6%; }</text>
+<text x="14" y="406" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 17</text>
+<text x="64" y="406" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        .b2 { width: 110px; height: 110px; bottom: 10%; right: 9%; animation-delay: -3s; }</text>
+<text x="14" y="428" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 18</text>
+<text x="64" y="428" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        .b3 { width: 70px; height: 70px; top: 18%; right: 22%; animation-delay: -6s; }</text>
+<text x="14" y="450" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 19</text>
+<text x="64" y="450" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        @keyframes bay { 50% { transform: translateY(-40px) scale(1.1); } }</text>
+<text x="14" y="472" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 20</text>
+<text x="64" y="472" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        .the {</text>
+<text x="14" y="494" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 21</text>
+<text x="64" y="494" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">            position: relative; width: min(640px, 92vw); padding: 44px 40px; text-align: center;</text>
+<text x="14" y="516" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 22</text>
+<text x="64" y="516" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">            background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.35);</text>
+<text x="14" y="538" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 23</text>
+<text x="64" y="538" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">            border-radius: 26px; backdrop-filter: blur(14px);</text>
+<text x="14" y="560" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 24</text>
+<text x="64" y="560" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">            box-shadow: 0 25px 60px rgba(0,0,0,.25); animation: hien .9s ease-out;</text>
+<text x="14" y="582" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 25</text>
+<text x="64" y="582" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        }</text>
+<text x="14" y="604" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 26</text>
+<text x="64" y="604" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        @keyframes hien { from { opacity: 0; transform: translateY(40px) scale(.95); } }</text>
+<text x="14" y="626" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 27</text>
+<text x="64" y="626" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        .nhan { display: inline-block; padding: 6px 16px; border-radius: 999px; font-size: 14px; font-weight: 600;</text>
+<text x="14" y="648" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 28</text>
+<text x="64" y="648" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">                letter-spacing: 2px; background: rgba(0,0,0,.25); margin-bottom: 18px; }</text>
+<text x="14" y="670" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 29</text>
+<text x="64" y="670" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        h1 { font-size: 40px; line-height: 1.2; margin-bottom: 6px;</text>
+<text x="14" y="692" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 30</text>
+<text x="64" y="692" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">             text-shadow: 0 0 18px rgba(255,255,255,.7), 0 4px 14px rgba(0,0,0,.3); animation: sang 3s ease-in-out infinite; }</text>
+<text x="14" y="714" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 31</text>
+<text x="64" y="714" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        @keyframes sang { 50% { text-shadow: 0 0 32px #fff, 0 4px 14px rgba(0,0,0,.3); } }</text>
+<text x="14" y="736" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 32</text>
+<text x="64" y="736" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        p { font-size: 17px; opacity: .92; margin-bottom: 8px; }</text>
+<text x="14" y="758" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 33</text>
+<text x="64" y="758" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        code { background: rgba(0,0,0,.3); padding: 3px 10px; border-radius: 8px; font-family: Consolas, monospace; }</text>
+<text x="14" y="780" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 34</text>
+<text x="64" y="780" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        .nut { display: flex; gap: 16px; justify-content: center; margin-top: 30px; flex-wrap: wrap; }</text>
+<text x="14" y="802" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 35</text>
+<text x="64" y="802" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        a { text-decoration: none; color: #fff; font-weight: 600; padding: 14px 26px; border-radius: 14px;</text>
+<text x="14" y="824" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 36</text>
+<text x="64" y="824" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">            transition: transform .25s, box-shadow .25s; }</text>
+<text x="14" y="846" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 37</text>
+<text x="64" y="846" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        .chinh { background: linear-gradient(90deg, #ffbe0b, #fb5607); box-shadow: 0 8px 22px rgba(251,86,7,.45); }</text>
+<text x="14" y="868" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 38</text>
+<text x="64" y="868" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        .phu { background: rgba(255,255,255,.18); border: 1px solid rgba(255,255,255,.5); }</text>
+<text x="14" y="890" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 39</text>
+<text x="64" y="890" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        a:hover { transform: translateY(-4px) scale(1.05); box-shadow: 0 14px 30px rgba(0,0,0,.3); }</text>
+<text x="14" y="912" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 40</text>
+<text x="64" y="912" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        @media (prefers-reduced-motion: reduce) { .the { animation: none; } }</text>
+<text x="14" y="934" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 41</text>
+<text x="64" y="934" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        @media print {</text>
+<text x="14" y="956" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 42</text>
+<text x="64" y="956" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">            @page { size: 1100px 640px; margin: 0; }</text>
+<text x="14" y="978" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 43</text>
+<text x="64" y="978" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">            * { -webkit-print-color-adjust: exact; print-color-adjust: exact;</text>
+<text x="14" y="1000" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 44</text>
+<text x="64" y="1000" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">                box-shadow: none !important; text-shadow: none !important;</text>
+<text x="14" y="1022" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 45</text>
+<text x="64" y="1022" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">                backdrop-filter: none !important; filter: none !important; animation: none !important; }</text>
+<text x="14" y="1044" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 46</text>
+<text x="64" y="1044" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">            body { height: 640px; min-height: 0; }</text>
+<text x="14" y="1066" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 47</text>
+<text x="64" y="1066" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">            html, body { background: none !important; }</text>
+<text x="14" y="1088" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 48</text>
+<text x="64" y="1088" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">            .the { background: rgba(255,255,255,.16) !important; }</text>
+<text x="14" y="1110" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 49</text>
+<text x="64" y="1110" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">            .phu { background: rgba(255,255,255,.2) !important; }</text>
+<text x="14" y="1132" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 50</text>
+<text x="64" y="1132" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">            .chinh { background: #fd7a05 !important; }</text>
+<text x="14" y="1154" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 51</text>
+<text x="64" y="1154" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        }</text>
+<text x="14" y="1176" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 52</text>
+<text x="64" y="1176" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        .ic { width: 18px; height: 18px; vertical-align: -3px; margin-right: 6px; }</text>
+<text x="14" y="1198" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 53</text>
+<text x="64" y="1198" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">    &lt;/style&gt;</text>
+<text x="14" y="1220" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 54</text>
+<text x="64" y="1220" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">&lt;/head&gt;</text>
+<text x="14" y="1242" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 55</text>
+<text x="64" y="1242" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">&lt;body&gt;</text>
+<text x="14" y="1264" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 56</text>
+<text x="64" y="1264" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">    &lt;div class="bong b1"&gt;&lt;/div&gt;&lt;div class="bong b2"&gt;&lt;/div&gt;&lt;div class="bong b3"&gt;&lt;/div&gt;</text>
+<text x="14" y="1286" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 57</text>
+<text x="64" y="1286" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">    &lt;div class="the"&gt;</text>
+<text x="14" y="1308" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 58</text>
+<text x="64" y="1308" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        &lt;h1&gt;KhánhVăn lab6 xin chào&lt;/h1&gt;</text>
+<text x="14" y="1330" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 59</text>
+<text x="64" y="1330" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        &lt;div class="nut"&gt;</text>
+<text x="14" y="1352" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 60</text>
+<text x="64" y="1352" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">            &lt;a class="chinh" href="/admin"&gt;&lt;svg class="ic" viewBox="0 0 24 24"&gt;&lt;rect x="4" y="10" width="16" height="11" rx="3" fill="#fff"/&gt;&lt;path d="M8 10V7a4 4 0 0 1 8 0v3" fill="none" stroke="#fff" stroke-width="2.6"/&gt;&lt;/svg&gt;Mở trang quản trị&lt;/a&gt;</text>
+<text x="14" y="1374" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 61</text>
+<text x="64" y="1374" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">            &lt;a class="phu" href="/missing"&gt;&lt;svg class="ic" viewBox="0 0 24 24"&gt;&lt;circle cx="12" cy="12" r="9" fill="none" stroke="#ff4d6d" stroke-width="3"/&gt;&lt;path d="M6 6l12 12" stroke="#ff4d6d" stroke-width="3"/&gt;&lt;/svg&gt;Thử trang 404&lt;/a&gt;</text>
+<text x="14" y="1396" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 62</text>
+<text x="64" y="1396" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        &lt;/div&gt;</text>
+<text x="14" y="1418" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 63</text>
+<text x="64" y="1418" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">    &lt;/div&gt;</text>
+<text x="14" y="1440" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 64</text>
+<text x="64" y="1440" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">&lt;/body&gt;</text>
+<text x="14" y="1462" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 65</text>
+<text x="64" y="1462" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">&lt;/html&gt;</text>
+</svg>

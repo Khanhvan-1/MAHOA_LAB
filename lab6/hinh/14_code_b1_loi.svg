@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="536" viewBox="0 0 900 536">
+<rect width="900" height="536" fill="#1e1e1e"/>
+<rect width="900" height="30" fill="#252526"/>
+<text x="12" y="21" fill="#cccccc" font-family="Segoe UI, sans-serif" font-size="15" xml:space="preserve">Lab06 &gt; webserver &gt; webserver_b1_loi.py</text>
+<text x="14" y="54" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  1</text>
+<text x="64" y="54" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">from http.server import BaseHTTPRequestHandler, HTTPServer</text>
+<text x="14" y="76" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  2</text>
+<text x="64" y="76" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">from os import getenv</text>
+<text x="14" y="98" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  3</text>
+<text x="64" y="98" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve"></text>
+<text x="14" y="120" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  4</text>
+<text x="64" y="120" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">PORT = int(getenv("LAB6_PORT", "8080"))</text>
+<text x="14" y="142" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  5</text>
+<text x="64" y="142" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve"></text>
+<text x="14" y="164" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  6</text>
+<text x="64" y="164" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve"></text>
+<text x="14" y="186" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  7</text>
+<text x="64" y="186" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">class LabHandler(BaseHTTPRequestHandler):</text>
+<text x="14" y="208" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  8</text>
+<text x="64" y="208" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">    def do_GET(self):</text>
+<text x="14" y="230" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  9</text>
+<text x="64" y="230" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">    body = b"Hello, this is a simple web server!"</text>
+<text x="14" y="252" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 10</text>
+<text x="64" y="252" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        self.send_response(200)</text>
+<text x="14" y="274" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 11</text>
+<text x="64" y="274" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        self.send_header("Content-Type", "text/plain; charset=utf-8")</text>
+<text x="14" y="296" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 12</text>
+<text x="64" y="296" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        self.end_headers()</text>
+<text x="14" y="318" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 13</text>
+<text x="64" y="318" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        self.wfile.write(body)</text>
+<text x="14" y="340" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 14</text>
+<text x="64" y="340" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve"></text>
+<text x="14" y="362" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 15</text>
+<text x="64" y="362" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve"></text>
+<text x="14" y="384" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 16</text>
+<text x="64" y="384" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">if __name__ == "__main__":</text>
+<text x="14" y="406" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 17</text>
+<text x="64" y="406" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">    with HTTPServer(("127.0.0.1", PORT), LabHandler) as server:</text>
+<text x="14" y="428" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 18</text>
+<text x="64" y="428" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        print(f"Server listening: http://127.0.0.1:{PORT}", flush=True)</text>
+<text x="14" y="450" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 19</text>
+<text x="64" y="450" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        try:</text>
+<text x="14" y="472" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 20</text>
+<text x="64" y="472" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">            server.serve_forever()</text>
+<text x="14" y="494" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 21</text>
+<text x="64" y="494" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        except KeyboardInterrupt:</text>
+<text x="14" y="516" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 22</text>
+<text x="64" y="516" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">            print("Server stopped.")</text>
+</svg>

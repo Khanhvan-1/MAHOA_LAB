@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1042" viewBox="0 0 900 1042">
+<rect width="900" height="1042" fill="#1e1e1e"/>
+<rect width="900" height="30" fill="#252526"/>
+<text x="12" y="21" fill="#cccccc" font-family="Segoe UI, sans-serif" font-size="15" xml:space="preserve">Lab06 &gt; netscanner &gt; network_scanner.py</text>
+<text x="14" y="54" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  1</text>
+<text x="64" y="54" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">import requests</text>
+<text x="14" y="76" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  2</text>
+<text x="64" y="76" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">from scapy.all import ARP, Ether, conf, get_if_hwaddr, srp</text>
+<text x="14" y="98" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  3</text>
+<text x="64" y="98" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve"></text>
+<text x="14" y="120" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  4</text>
+<text x="64" y="120" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve"></text>
+<text x="14" y="142" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  5</text>
+<text x="64" y="142" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">def get_vendor(mac):</text>
+<text x="14" y="164" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  6</text>
+<text x="64" y="164" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">    try:</text>
+<text x="14" y="186" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  7</text>
+<text x="64" y="186" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        url = "https://api.macvendors.com/" + mac</text>
+<text x="14" y="208" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  8</text>
+<text x="64" y="208" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        reply = requests.get(url, timeout=5)</text>
+<text x="14" y="230" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve">  9</text>
+<text x="64" y="230" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        if reply.status_code == 200:</text>
+<text x="14" y="252" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 10</text>
+<text x="64" y="252" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">            return reply.text</text>
+<text x="14" y="274" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 11</text>
+<text x="64" y="274" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        return "Unknown vendor"</text>
+<text x="14" y="296" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 12</text>
+<text x="64" y="296" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">    except requests.RequestException:</text>
+<text x="14" y="318" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 13</text>
+<text x="64" y="318" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">        return "Lookup failed"</text>
+<text x="14" y="340" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 14</text>
+<text x="64" y="340" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve"></text>
+<text x="14" y="362" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 15</text>
+<text x="64" y="362" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve"></text>
+<text x="14" y="384" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 16</text>
+<text x="64" y="384" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">iface, my_ip, gateway = conf.route.route("0.0.0.0")</text>
+<text x="14" y="406" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 17</text>
+<text x="64" y="406" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">card = conf.ifaces.dev_from_networkname(iface)</text>
+<text x="14" y="428" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 18</text>
+<text x="64" y="428" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve"></text>
+<text x="14" y="450" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 19</text>
+<text x="64" y="450" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">print("Card     :", card.name)</text>
+<text x="14" y="472" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 20</text>
+<text x="64" y="472" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">print("My IP    :", my_ip)</text>
+<text x="14" y="494" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 21</text>
+<text x="64" y="494" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">print("My MAC   :", get_if_hwaddr(iface))</text>
+<text x="14" y="516" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 22</text>
+<text x="64" y="516" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">print("Gateway  :", gateway)</text>
+<text x="14" y="538" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 23</text>
+<text x="64" y="538" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve"></text>
+<text x="14" y="560" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 24</text>
+<text x="64" y="560" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">ok = input("Dung mang rieng cua minh? Gui ARP toi gateway (y/N): ")</text>
+<text x="14" y="582" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 25</text>
+<text x="64" y="582" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">if ok.strip().lower() != "y":</text>
+<text x="14" y="604" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 26</text>
+<text x="64" y="604" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">    print("Da huy. Khong gui goi ARP.")</text>
+<text x="14" y="626" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 27</text>
+<text x="64" y="626" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">    raise SystemExit(0)</text>
+<text x="14" y="648" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 28</text>
+<text x="64" y="648" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve"></text>
+<text x="14" y="670" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 29</text>
+<text x="64" y="670" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">packet = Ether(dst="ff:ff:ff:ff:ff:ff") / ARP(pdst=gateway)</text>
+<text x="14" y="692" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 30</text>
+<text x="64" y="692" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">answered, _ = srp(packet, iface=iface, timeout=3, retry=1, verbose=False)</text>
+<text x="14" y="714" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 31</text>
+<text x="64" y="714" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve"></text>
+<text x="14" y="736" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 32</text>
+<text x="64" y="736" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">if not answered:</text>
+<text x="14" y="758" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 33</text>
+<text x="64" y="758" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">    print("No ARP reply. Kiem tra mang/card/Npcap.")</text>
+<text x="14" y="780" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 34</text>
+<text x="64" y="780" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">    raise SystemExit(1)</text>
+<text x="14" y="802" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 35</text>
+<text x="64" y="802" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve"></text>
+<text x="14" y="824" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 36</text>
+<text x="64" y="824" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">for _, reply in answered:</text>
+<text x="14" y="846" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 37</text>
+<text x="64" y="846" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">    print("ARP reply:", reply.psrc, "is-at", reply.hwsrc)</text>
+<text x="14" y="868" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 38</text>
+<text x="64" y="868" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">    gw_mac = reply.hwsrc</text>
+<text x="14" y="890" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 39</text>
+<text x="64" y="890" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve"></text>
+<text x="14" y="912" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 40</text>
+<text x="64" y="912" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">look = input("Tra hang san xuat MAC? (y/Enter de bo qua): ")</text>
+<text x="14" y="934" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 41</text>
+<text x="64" y="934" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">if look.strip().lower() == "y":</text>
+<text x="14" y="956" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 42</text>
+<text x="64" y="956" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">    print("Vendor   :", get_vendor(gw_mac))</text>
+<text x="14" y="978" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 43</text>
+<text x="64" y="978" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">else:</text>
+<text x="14" y="1000" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 44</text>
+<text x="64" y="1000" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">    print("Bo qua tra hang.")</text>
+<text x="14" y="1022" fill="#858585" font-family="Consolas, monospace" font-size="17" xml:space="preserve"> 45</text>
+<text x="64" y="1022" fill="#d4d4d4" font-family="Consolas, monospace" font-size="17" xml:space="preserve">print("Go 'arp -a' de doi chieu MAC cua", gateway)</text>
+</svg>
