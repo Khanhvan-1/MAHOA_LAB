@@ -15,7 +15,7 @@ An toàn mạng và giám sát hệ thống theo LAB6_HuongDan.docx. Thư mục 
 - Bài 03 – Bắt gói TCP trên loopback cổng 8080: quan sát bắt tay 3 bước S → SA → A, cổng tạm, cờ PA/FA.
 - Bài 04 – Kiểm tra cổng 80, 443, 8080: OPEN khi server chạy, CLOSED (refused) sau khi dừng; UNKNOWN khi hết thời gian chờ.
 - Bài 05 – ICMP: bắt cặp Echo Request/Reply (Type 8/0, cùng ID/Seq), lưu `icmp_original.pcap`; sửa payload thành `LAB6_MODIFIED` trên bản sao, tính lại `len` = 41 và hai checksum, chỉ ghi ra tệp, không phát lên mạng.
-- Bài 06 – Giám sát: CPU, RAM, Disk, bộ đếm mạng, 5 tiến trình; ghi 3 mẫu vào `system_monitor.log`; bot Telegram (`get_chat_id.py`, `send_test.py`, `monitor-bot.py`) và nhánh ngoại tuyến `monitor-bot-offline.py`.
+- Bài 06 – Giám sát: CPU, RAM, Disk, bộ đếm mạng, 5 tiến trình; ghi 3 mẫu vào `system_monitor.log`; gửi thật bản tin CPU/RAM qua bot Telegram (`get_chat_id.py`, `send_test.py`, `monitor-bot.py`: 1 tin thử + 3 Sample) và nhánh ngoại tuyến `monitor-bot-offline.py`.
 - Mở rộng: giao diện Tkinter kiểm tra cổng `port_gui.py`; thêm Disk vào bản tin (`monitor-bot-disk.py`); Tkinter hiển thị IP/MAC gateway (`gateway_gui.py`) và dòng TCP loopback (`tcp_gui.py`).
 
 ## 3. Chạy bằng Terminal
@@ -49,4 +49,4 @@ Nếu cổng 8080 bận: `$env:LAB6_PORT = "18080"` trong mọi Terminal dùng c
 
 ## 4. Ghi chú
 
-Báo cáo đầy đủ kèm 65 hình minh chứng dạng vector SVG: `Lab16_Lop11THMT_1150080021_NguyenHungVanKhanh.docx`. Bài 06 thực hiện nhánh ngoại tuyến: chỉ kiểm tra việc tạo bản tin CPU/RAM, chưa kiểm chứng gửi và nhận tin Telegram thật. Không lưu token, Chat ID, tệp PCAP hay log vào kho. Gói ICMP đã sửa chỉ lưu thành tệp, không truyền lên mạng.
+Báo cáo đầy đủ kèm 65 hình minh chứng dạng vector SVG: `Lab16_Lop11THMT_1150080021_NguyenHungVanKhanh.docx`. Bài 06 đã gửi và nhận tin Telegram thật; token chỉ nhập ẩn, Chat ID được che trong hình. Không lưu token, Chat ID, tệp PCAP hay log vào kho. Gói ICMP đã sửa chỉ lưu thành tệp, không truyền lên mạng.
