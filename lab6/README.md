@@ -16,7 +16,7 @@ An toàn mạng và giám sát hệ thống theo LAB6_HuongDan.docx. Thư mục 
 - Bài 04 – Kiểm tra cổng 80, 443, 8080: OPEN khi server chạy, CLOSED (refused) sau khi dừng; UNKNOWN khi hết thời gian chờ.
 - Bài 05 – ICMP: bắt cặp Echo Request/Reply (Type 8/0, cùng ID/Seq), lưu `icmp_original.pcap`; sửa payload thành `LAB6_MODIFIED` trên bản sao, tính lại `len` = 41 và hai checksum, chỉ ghi ra tệp, không phát lên mạng.
 - Bài 06 – Giám sát: CPU, RAM, Disk, bộ đếm mạng, 5 tiến trình; ghi 3 mẫu vào `system_monitor.log`; gửi thật bản tin CPU/RAM qua bot Telegram (`get_chat_id.py`, `send_test.py`, `monitor-bot.py`: 1 tin thử + 3 Sample) và nhánh ngoại tuyến `monitor-bot-offline.py`.
-- Mở rộng: giao diện Tkinter kiểm tra cổng `port_gui.py`; thêm Disk vào bản tin (`monitor-bot-disk.py`); Tkinter hiển thị IP/MAC gateway (`gateway_gui.py`) và dòng TCP loopback (`tcp_gui.py`).
+- Mở rộng: giao diện Tkinter kiểm tra cổng `port_gui.py`; thêm Disk vào bản tin và gửi Telegram thật (`monitor-bot-disk.py`, bản ngoại tuyến `monitor-bot-disk-offline.py`); Tkinter hiển thị IP/MAC gateway (`gateway_gui.py`) và dòng TCP loopback (`tcp_gui.py`).
 
 ## 3. Chạy bằng Terminal
 
@@ -43,6 +43,7 @@ ping -n 3 127.0.0.1
 .\.venv\Scripts\python.exe .\mo_rong\gateway_gui.py
 .\.venv\Scripts\python.exe .\mo_rong\tcp_gui.py
 .\.venv\Scripts\python.exe .\monitor\monitor-bot-disk.py
+.\.venv\Scripts\python.exe .\monitor\monitor-bot-disk-offline.py
 ```
 
 Nếu cổng 8080 bận: `$env:LAB6_PORT = "18080"` trong mọi Terminal dùng cho Lab 6.
